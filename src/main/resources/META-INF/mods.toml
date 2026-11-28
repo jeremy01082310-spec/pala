@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="agarralapala"
+version="1.0.0"
+displayName="Agarrame Loco"
+description='''
+Cada tanto aparece la pala en pantalla. Agarrame loco.
+'''
+
+[[dependencies.agarralapala]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.agarralapala]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
